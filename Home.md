@@ -14,5 +14,3 @@ For build instructions and license details, see the [main README](https://github
 - [[Filesystem]]
 - [[Networking]]
 - [[Roadmap]]
-
-# this is very WIP
