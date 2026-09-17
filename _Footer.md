@@ -1,0 +1,1 @@
+© 2026 David S. All rights reserved.
